@@ -1,5 +1,5 @@
 ## Navigation
-- [Домашняя](Home.md)
-- [Использование](Usage.md)
-- [API](API.md)
-- [Примеры](Examples.md)
+- [Домашняя](Home)
+- [Использование](Usage)
+- [API](API)
+- [Примеры](Examples)
