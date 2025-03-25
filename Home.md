@@ -1,19 +1,11 @@
-<br><p align="center">Python API для сервиса отправки сообщений sms.ru</p>
+# Добро пожаловать в документацию по smsru_api
 
-Python Versions\
-![pyversions](https://img.shields.io/pypi/pyversions/smsru-api?label=Python) 
+Эта вики предназначена для предоставления информации о библиотеке smsru_api, которая позволяет взаимодействовать с API sms.ru для отправки SMS-сообщений и выполнения других операций.
 
-PyPI\
-![PyPI - Downloads](https://img.shields.io/pypi/dm/smsru-api?label=PyPI%20Downloads) ![pypi](https://img.shields.io/pypi/v/smsru-api?label=PyPI%20Release)
+## Содержание
 
-GitHub\
-![Downloads](https://img.shields.io/github/downloads/XpycTee/smsru_api/total?label=GitHub%20Downloads) ![GitHub Release](https://img.shields.io/github/v/release/xpyctee/smsru_api?label=GitHub%20Release) ![Contributors](https://img.shields.io/github/contributors/XpycTee/smsru_api?color=dark-green&label=Contributors) ![Issues](https://img.shields.io/github/issues/XpycTee/smsru_api?label=Issues) 
+- [Начало работы](Использование.md) - Узнайте, как начать использовать библиотеку и отправлять сообщения.
+- [API](API.md) - Подробная документация по API, включая доступные методы и их параметры.
+- [Примеры](Examples.md) - Практические примеры использования библиотеки в различных сценариях.
 
-License\
-![License](https://img.shields.io/github/license/XpycTee/smsru_api?label=License) 
-
-## Установка
-Установите с помощью pip.
-```
-pip install smsru-api
-```
+Если у вас есть вопросы или предложения, не стесняйтесь обращаться!
