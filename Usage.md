@@ -380,7 +380,7 @@ response = smsru.stop_list()
 from smsru_api import Client
 smsru = Client('Your API KEY')
 
-response = smsru.add_callback('https://campany.com/callback')
+response = smsru.add_callback('https://company.com/callback')
 ```
 
 **Ответ от сервера:**
@@ -390,7 +390,7 @@ response = smsru.add_callback('https://campany.com/callback')
     "status": "OK",
     "status_code": 100,
     "callback": [
-        "https://campany.com/callback",
+        "https://company.com/callback",
         "http://anothersite.ru/callback/index.php"
     ]
 }
@@ -404,7 +404,7 @@ response = smsru.add_callback('https://campany.com/callback')
 from smsru_api import Client
 smsru = Client('Your API KEY')
 
-response = smsru.del_callback('https://campany.com/callback')
+response = smsru.del_callback('https://company.com/callback')
 ```
 
 **Ответ от сервера:**
@@ -437,7 +437,7 @@ response = smsru.callbacks()
     "status": "OK",
     "status_code": 100,
     "callback": [
-        "https://campany.com/callback",
+        "https://company.com/callback",
         "http://anothersite.ru/callback/index.php"
     ]
 }
