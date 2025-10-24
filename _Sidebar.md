@@ -11,5 +11,4 @@
     - [Отправители](Usage#senders)
     - [Стоп-листы](Usage#stop-lists)
     - [Callbacks](Usage#callbacks)
-- [API](API)
 - [Примеры](Examples)
